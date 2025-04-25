@@ -1,9 +1,12 @@
 import "./App.css";
+import Hero from "./components/Hero/Hero";
+import Navbar from "./components/Navbar/Navbar";
 
 function App() {
   return (
     <>
-      <h1 className="text-8xl">Assignment 07</h1>
+      <Navbar></Navbar>
+      <Hero></Hero>
     </>
   );
 }

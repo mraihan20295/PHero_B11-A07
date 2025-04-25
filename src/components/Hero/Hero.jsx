@@ -1,0 +1,24 @@
+import React from "react";
+import "../../App.css";
+
+const Hero = () => {
+  return (
+    <div className="min-h-[730px] text-white relative flex justify-center items-center">
+      <div className="absolute -z-10 inset-0 bg-[url(../../../src/assets/Banner-min.jpg)] bg-size-[130%] bg-no-repeat bg-position-[center_right] -scale-x-100"></div>
+      <div className="wrapper flex flex-col gap-5">
+        <h1 className="text-5xl font-semibold max-w-[630px]">
+          Bid on Unique Items from Around the World
+        </h1>
+        <p className="font-light text-2xl opacity-80 max-w-[630px]">
+          Discover rare collectibles, luxury goods, and vintage treasures in our
+          curated auctions
+        </p>
+        <button className="btn bg-white text-black text-xl rounded-4xl p-6 w-max">
+          Explore Auctions
+        </button>
+      </div>
+    </div>
+  );
+};
+
+export default Hero;
