@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "title": "Vintage Leica M3 Camera",
+    "description": "A classic 35mm rangefinder camera, known for its precision and craftsmanship.",
+    "currentBidPrice": 2850,
+    "timeLeft": 2,
+    "bidsCount": 5,
+    "image": "https://i.ibb.co.com/HDf1gHPD/Bid1-min.png"
+  },
+  {
+    "id": 2,
+    "title": "1965 Gibson SG Standard Electric Guitar",
+    "description": "A legendary electric guitar known for its distinctive sound and design.",
+    "currentBidPrice": 2850,
+    "timeLeft": 2,
+    "bidsCount": 4,
+    "image": "https://i.ibb.co.com/h5mX2Ns/Bid2-min.png"
+  },
+  {
+    "id": 3,
+    "title": "Original Apple Macintosh 128K (1984)",
+    "description": "The first Macintosh computer, with a distinctive design and revolutionary interface.",
+    "currentBidPrice": 2850,
+    "timeLeft": 2,
+    "bidsCount": 3,
+    "image": "https://i.ibb.co.com/Q348cdyH/Bid3-min.png"
+  },
+  {
+    "id": 4,
+    "title": "Rolex Submariner 16610",
+    "description": "A luxury Swiss watch known for its durability and timeless elegance.",
+    "currentBidPrice": 2850,
+    "timeLeft": 2,
+    "bidsCount": 2,
+    "image": "https://i.ibb.co.com/8D6Wy9MT/Bid4-min.png"
+  },
+  {
+    "id": 5,
+    "title": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
+    "description": "A collectible first edition of the classic novel, in excellent condition.",
+    "currentBidPrice": 2850,
+    "timeLeft": 2,
+    "bidsCount": 6,
+    "image": "https://i.ibb.co.com/pjMxH85B/Bid5-min.png"
+  },
+  {
+    "id": 6,
+    "title": "Mid-Century Modern Eames Lounge Chair",
+    "description": "An iconic lounge chair known for its design and comfort, a must-have for collectors.",
+    "currentBidPrice": 2850,
+    "timeLeft": 2,
+    "bidsCount": 1,
+    "image": "https://i.ibb.co.com/DD0qW5H6/Bid6-min.png"
+  },
+  {
+    "id": 7,
+    "title": "Banksy Original Screen Print",
+    "description": "An authentic screen print by the renowned street artist Banksy, highly sought after.",
+    "currentBidPrice": 2850,
+    "timeLeft": 2,
+    "bidsCount": 7,
+    "image": "https://i.ibb.co.com/kVfN1MgW/Bid7-min.png"
+  }
+]
