@@ -65,7 +65,7 @@ const Navbar = () => {
         <div className="navbar-end gap-3">
           <a
             href="#"
-            className="flex justify-center items-center bg-[#ebf0f5] rounded-full p-2"
+            className="flex justify-center items-center bg-[#ebf0f5] rounded-full p-2 max-[500px]:hidden"
           >
             <IoNotificationsOutline size={25} />
           </a>
