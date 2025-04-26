@@ -46,7 +46,7 @@ const Auctions = () => {
 
         <div className="mt-8 grid max-xl:grid-cols-1 max-2xl:grid-cols-[2fr_1.3fr] 2xl:grid-cols-[2fr_500px] gap-6">
           <div className=" py-4 rounded-3xl bg-white">
-            <div className="px-8 py-4 grid grid-cols-5 items-center justify-items-center">
+            <div className="px-8 py-4 grid grid-cols-5 items-center justify-items-center text-lg">
               <p className="col-span-2 justify-self-start">Items</p>
               <p>Current Bid</p>
               <p>Time Left</p>

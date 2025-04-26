@@ -33,7 +33,7 @@ const Favorites = ({ favorites, handleRemoveFromFavorites }) => {
 
       <div className="mt-8 flex items-center gap-4 text-2xl">
         <p>Total bids Amount</p>
-        <p className="font-medium ml-auto">${bidsAmount}</p>
+        <p className="font-medium ml-auto">${bidsAmount.toLocaleString()}</p>
       </div>
     </div>
   );
