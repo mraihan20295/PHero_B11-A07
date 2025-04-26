@@ -4,7 +4,7 @@ import "../../App.css";
 const Hero = () => {
   return (
     <div className="min-h-[730px] text-white relative flex justify-center items-center">
-      <div className="absolute -z-10 inset-0 bg-[url(../../../src/assets/Banner-min.jpg)] bg-size-[130%] bg-no-repeat bg-position-[center_right] -scale-x-100"></div>
+      <div className="absolute -z-10 inset-0 bg-size-[135%] bg-[url(https://i.ibb.co.com/Kcqvjy3V/Banner-min.jpg)] bg-no-repeat bg-position-[center_right] -scale-x-100"></div>
       <div className="wrapper flex flex-col gap-5">
         <h1 className="text-5xl font-semibold max-w-[630px]">
           Bid on Unique Items from Around the World
