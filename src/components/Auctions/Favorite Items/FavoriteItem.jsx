@@ -20,7 +20,7 @@ const FavoriteItem = ({ item, handleRemoveFromFavorites }) => {
       </div>
       <button
         onClick={() => handleRemoveFromFavorites(item.id)}
-        className="min-[500px]:ml-auto self-center hover:bg-[#DCE5F3] transition-all p-3 cursor-pointer duration-200 rounded-full"
+        className="min-[500px]:ml-auto self-center hover:bg-[#ffc2c2] transition-all p-3 cursor-pointer duration-200 rounded-full"
       >
         <MdOutlineClose size={25} />
       </button>

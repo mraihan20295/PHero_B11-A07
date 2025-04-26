@@ -3,7 +3,7 @@ import React from "react";
 const Footer = () => {
   return (
     <div className="py-32 ">
-      <div className="wrapper flex flex-col gap-7 justify-center items-center">
+      <div className="wrapper flex flex-col gap-7 justify-center items-center text-center">
         <a href="#" className="text-xl">
           Auction<span className="font-bold text-[#ffd336]">Gallery</span>
         </a>
@@ -13,7 +13,7 @@ const Footer = () => {
           <span>Won.</span>
         </div>
 
-        <ul className="flex gap-8">
+        <ul className="grid gap-4 min-[500px]:gap-8 min-[500px]:grid-flow-col">
           <li>
             <a href="#">Home</a>
           </li>

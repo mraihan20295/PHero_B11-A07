@@ -15,7 +15,9 @@ const Bid_Item = ({ bid, handleAddToFavorites }) => {
           <h3>{bid.title}</h3>
         </div>
         <p>${bid.currentBidPrice.toLocaleString()}</p>
-        <p>{bid.timeLeft} Days left</p>
+        <div className="badge badge-soft badge-info">
+          {bid.timeLeft} Days left
+        </div>
         <button
           onClick={() => handleAddToFavorites(bid.id)}
           className="cursor-pointer btn-heart"
@@ -30,7 +32,6 @@ const Bid_Item = ({ bid, handleAddToFavorites }) => {
       </div>
 
       {/* Mobile Version */}
-
       <div className="md:hidden card bg-base-100 w-full shadow-sm hover:shadow-lg">
         <figure>
           <img src={bid.image} alt="" />
@@ -40,7 +41,6 @@ const Bid_Item = ({ bid, handleAddToFavorites }) => {
           <p>{bid.description}</p>
           <div className="flex w-full max-[425px]:gap-3 min-[426px]:gap-8 items-center mt-3">
             <p>${bid.currentBidPrice.toLocaleString()}</p>
-            {/* <p className="">{bid.timeLeft} Days left</p> */}
             <div className="badge badge-soft badge-info">
               {bid.timeLeft} Days left
             </div>
