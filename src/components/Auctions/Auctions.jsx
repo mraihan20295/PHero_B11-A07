@@ -45,20 +45,22 @@ const Auctions = () => {
         <p className="text-xl mt-5">Discover and bid on extraordinary items</p>
 
         <div className="mt-8 grid max-xl:grid-cols-1 max-2xl:grid-cols-[2fr_1.3fr] 2xl:grid-cols-[2fr_500px] gap-6">
-          <div className=" py-4 rounded-3xl bg-white">
-            <div className="px-8 py-4 grid grid-cols-5 items-center justify-items-center text-lg">
+          <div className=" py-4 rounded-3xl bg-white max-md:px-4">
+            <div className="max-md:hidden px-8 py-4 grid grid-cols-5 items-center justify-items-center text-lg">
               <p className="col-span-2 justify-self-start">Items</p>
               <p>Current Bid</p>
               <p>Time Left</p>
               <p>Bid Now</p>
             </div>
-            {bids.map((bid) => (
-              <Bid_Item
-                key={bid.id}
-                bid={bid}
-                handleAddToFavorites={handleAddToFavorites}
-              ></Bid_Item>
-            ))}
+            <div className="flex flex-col max-md:gap-6">
+              {bids.map((bid) => (
+                <Bid_Item
+                  key={bid.id}
+                  bid={bid}
+                  handleAddToFavorites={handleAddToFavorites}
+                ></Bid_Item>
+              ))}
+            </div>
           </div>
           <Favorites
             favorites={favorites}
