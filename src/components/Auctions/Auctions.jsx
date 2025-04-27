@@ -2,7 +2,7 @@ import React from "react";
 import { useState, useEffect } from "react";
 import Bid_Item from "./Bid Item/Bid_Item";
 import Favorites from "./Favorite Items/Favorites";
-import { ToastContainer, toast } from "react-toastify";
+import { toast } from "react-toastify";
 
 const Auctions = () => {
   const notify = () => toast("Item added to favorites");
