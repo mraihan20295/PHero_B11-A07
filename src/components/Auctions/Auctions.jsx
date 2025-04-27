@@ -2,8 +2,11 @@ import React from "react";
 import { useState, useEffect } from "react";
 import Bid_Item from "./Bid Item/Bid_Item";
 import Favorites from "./Favorite Items/Favorites";
+import { ToastContainer, toast } from "react-toastify";
 
 const Auctions = () => {
+  const notify = () => toast("Item added to favorites");
+
   const [bids, SetBids] = useState([]);
   const [favorites, setFavorites] = useState([]);
 
@@ -20,6 +23,8 @@ const Auctions = () => {
   }, []);
 
   const handleAddToFavorites = (bidId) => {
+    notify();
+
     const updatedBids = bids.map((bid) =>
       bid.id === bidId ? { ...bid, isHeartClicked: true } : bid
     );

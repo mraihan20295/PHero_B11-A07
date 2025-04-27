@@ -19,7 +19,9 @@ const Bid_Item = ({ bid, handleAddToFavorites }) => {
           {bid.timeLeft} Days left
         </div>
         <button
-          onClick={() => handleAddToFavorites(bid.id)}
+          onClick={() => {
+            handleAddToFavorites(bid.id);
+          }}
           className="cursor-pointer btn-heart"
           disabled={bid.isHeartClicked}
         >

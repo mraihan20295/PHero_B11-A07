@@ -1,7 +1,10 @@
 import React from "react";
 import { MdOutlineClose } from "react-icons/md";
+import { toast } from "react-toastify";
 
 const FavoriteItem = ({ item, handleRemoveFromFavorites }) => {
+  const notify = () => toast("Item removed from favorites");
+
   return (
     <div className="flex max-[500px]:flex-col gap-6 py-4 border-b border-[#DCE5F3] max-[500px]:items-center max-[500px]:text-center">
       <img
@@ -19,7 +22,10 @@ const FavoriteItem = ({ item, handleRemoveFromFavorites }) => {
         </div>
       </div>
       <button
-        onClick={() => handleRemoveFromFavorites(item.id)}
+        onClick={() => {
+          handleRemoveFromFavorites(item.id);
+          notify();
+        }}
         className="min-[500px]:ml-auto self-center hover:bg-[#ffc2c2] transition-all p-3 cursor-pointer duration-200 rounded-full"
       >
         <MdOutlineClose size={25} />
